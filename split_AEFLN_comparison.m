@@ -4,9 +4,6 @@
 %  Unknown system: sigmoid soft-clipping loudspeaker model (Case-I)
 %  All updates are plain LMS (same style as the Split AEFLN LMS code)
 %
-%  Refs: V. Patel et al., IEEE TCAS-I, 63(9), 2016 (AEFLN)
-%        S. S. Bhattacharjee, N. V. George, IEEE TCAS-II, 67(12), 2020 (IAEFLN)
-%
 %  Expansion for every tap x(n-k+1), order P, trig = [sin(pi l x), cos(pi l x)]:
 %    AEFLN        : exp(-a      |x|) .* trig           1 decay factor
 %    IAEFLN       : exp(-a_j    |x|) .* trig           2PN decay factors
